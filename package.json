@@ -1,0 +1,35 @@
+{
+  "name": "deadmanvault-opnet-vercel",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build:contract": "npx asc contracts/deadman-vault/src/index.ts --config contracts/deadman-vault/asconfig.json --target deadmanvault --measure --uncheckedBehavior never",
+    "deploy:contract": "node scripts/deploy-deadmanvault.mjs",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@btc-vision/bitcoin-rpc": "^1.1.2",
+    "@btc-vision/transaction": "^1.8.0",
+    "@btc-vision/walletconnect": "^1.10.4",
+    "@neondatabase/serverless": "^1.0.2",
+    "@types/node": "^25.3.5",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vercel/postgres": "^0.10.0",
+    "clsx": "^2.1.1",
+    "next": "^16.1.6",
+    "opnet": "^1.8.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "typescript": "^5.9.3",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@btc-vision/assemblyscript": "^0.29.3",
+    "@btc-vision/btc-runtime": "^1.10.12",
+    "@btc-vision/opnet-transform": "^1.2.0"
+  }
+}

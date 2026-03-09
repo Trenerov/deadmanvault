@@ -1,0 +1,12 @@
+{
+  "targets": {
+    "deadmanvault": {
+      "outFile": "build/DeadmanVault.wasm",
+      "use": ["abort=contracts/deadman-vault/src/index/abort"]
+    }
+  },
+  "options": {
+    "bindings": "raw",
+    "transform": ["@btc-vision/opnet-transform"]
+  }
+}

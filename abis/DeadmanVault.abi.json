@@ -1,0 +1,229 @@
+{
+    "functions": [
+        {
+            "name": "createVault",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "heir",
+                    "type": "ADDRESS"
+                },
+                {
+                    "name": "heartbeatIntervalSec",
+                    "type": "UINT64"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "vaultId",
+                    "type": "UINT64"
+                }
+            ]
+        },
+        {
+            "name": "heartbeat",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "vaultId",
+                    "type": "UINT64"
+                }
+            ],
+            "outputs": []
+        },
+        {
+            "name": "refreshClaimable",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "vaultId",
+                    "type": "UINT64"
+                }
+            ],
+            "outputs": []
+        },
+        {
+            "name": "triggerEmergency",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "vaultId",
+                    "type": "UINT64"
+                }
+            ],
+            "outputs": []
+        },
+        {
+            "name": "claimBTC",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "vaultId",
+                    "type": "UINT64"
+                },
+                {
+                    "name": "to",
+                    "type": "ADDRESS"
+                }
+            ],
+            "outputs": []
+        },
+        {
+            "name": "claimOP20",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "vaultId",
+                    "type": "UINT64"
+                },
+                {
+                    "name": "tokenId",
+                    "type": "ADDRESS"
+                },
+                {
+                    "name": "to",
+                    "type": "ADDRESS"
+                },
+                {
+                    "name": "amount",
+                    "type": "UINT256"
+                }
+            ],
+            "outputs": []
+        },
+        {
+            "name": "ownerOfVault",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "vaultId",
+                    "type": "UINT64"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "owner",
+                    "type": "ADDRESS"
+                }
+            ]
+        },
+        {
+            "name": "heirOfVault",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "vaultId",
+                    "type": "UINT64"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "heir",
+                    "type": "ADDRESS"
+                }
+            ]
+        },
+        {
+            "name": "statusOfVault",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "vaultId",
+                    "type": "UINT64"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "status",
+                    "type": "UINT8"
+                }
+            ]
+        },
+        {
+            "name": "heartbeatIntervalOfVault",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "vaultId",
+                    "type": "UINT64"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "heartbeatIntervalSec",
+                    "type": "UINT64"
+                }
+            ]
+        },
+        {
+            "name": "lastHeartbeatOfVault",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "vaultId",
+                    "type": "UINT64"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "lastHeartbeatSec",
+                    "type": "UINT64"
+                }
+            ]
+        },
+        {
+            "name": "createdAtOfVault",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [
+                {
+                    "name": "vaultId",
+                    "type": "UINT64"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "createdAtSec",
+                    "type": "UINT64"
+                }
+            ]
+        },
+        {
+            "name": "vaultCounter",
+            "type": "Function",
+            "payable": false,
+            "onlyOwner": false,
+            "inputs": [],
+            "outputs": [
+                {
+                    "name": "vaultCounter",
+                    "type": "UINT64"
+                }
+            ]
+        }
+    ],
+    "events": []
+}
